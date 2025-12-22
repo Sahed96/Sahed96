@@ -116,19 +116,13 @@ const Sahed96 = {
 
 ## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="35"> &nbsp;Skill Levels
 
-<div align="center">
-
-**Frontend Development** ![80%](https://progress-bar.dev/80/?scale=100&width=400&color=00d9ff&suffix=%)
-
-**React Ecosystem** ![75%](https://progress-bar.dev/75/?scale=100&width=400&color=61dafb&suffix=%)
-
-**Backend Development** ![50%](https://progress-bar.dev/50/?scale=100&width=400&color=68a063&suffix=%)
-
-**UI/UX Design** ![85%](https://progress-bar.dev/85/?scale=100&width=400&color=ff6b6b&suffix=%)
-
-**RESTful APIs** ![55%](https://progress-bar.dev/55/?scale=100&width=400&color=ffd93d&suffix=%)
-
-</div>
+```text
+⚡ Frontend Development    ████████████████░░░░  80%
+⚛️  React Ecosystem         ███████████████░░░░░  75%
+🔧 Backend Development     ██████████░░░░░░░░░░  50%
+🎨 UI/UX Design            █████████████████░░░  85%
+🔌 RESTful APIs            ███████████░░░░░░░░░  55%
+```
 
 <br>
 
@@ -156,7 +150,7 @@ const Sahed96 = {
 ## 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Sahed96&theme=radical&no-frame=true&no-bg=true&row=1&column=7" width="100%" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Sahed96&theme=radical&no-frame=false&no-bg=false&margin-w=4&margin-h=4" width="100%" alt="GitHub Trophies" />
 </div>
 
 <br>
@@ -178,12 +172,10 @@ const Sahed96 = {
 ## 🐍 Contribution Snake
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sahed96/Sahed96/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sahed96/Sahed96/output/github-contribution-grid-snake.svg" />
-    <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Sahed96/Sahed96/output/github-contribution-grid-snake-dark.svg" width="100%" />
-  </picture>
+  <img src="https://github.com/Sahed96/Sahed96/blob/output/github-contribution-grid-snake-dark.svg" alt="Snake Animation" />
 </div>
+
+> **Note:** To enable the snake animation, you need to set up a GitHub Action. [Click here for setup instructions](https://github.com/Platane/snk)
 
 <br>
 
