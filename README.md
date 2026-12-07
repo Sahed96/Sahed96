@@ -1,4 +1,4 @@
-<img src="./banner.png" width="100%" alt="Md Golam Rosul Khan — Web Developer & Trainer, Bogura, Bangladesh"/>
+<img src="./banner-animated.gif" width="100%" alt="Md Golam Rosul Khan — Web Developer & Trainer, Bogura, Bangladesh"/>
 
 <div align="center">
 
