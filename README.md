@@ -22,7 +22,7 @@ Right now I am building **Bogura Helpline**, a service platform for my city (Nex
 - 💬 Ask me about: web design training, IT support, SEO basics
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/golam-rosul-sahed/)
-[![Website](https://img.shields.io/badge/Web-sahedkhan.me-0D1117?style=flat-square&logo=googlechrome&logoColor=white)](https://sahedkhan.me)
+[![Website](https://img.shields.io/badge/Web-itzsahed.cv-0D1117?style=flat-square&logo=googlechrome&logoColor=white)](https://itzsahed.cv)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sahed18khan@gmail.com)
 
 ## 💼 What I Do
